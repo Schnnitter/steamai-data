@@ -1,0 +1,6 @@
+2026-12-01 | cloud collect
+
+CS2: snapshots=1 items=36983
+DOTA2: snapshots=1 items=27697
+TF2: snapshots=1 items=81085
+RUST: snapshots=1 items=5653
